@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "termrecorder"
+version = "0.1.0"
+description = "Record terminal debugging sessions as structured, searchable JSON"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "TermRecorder Team", email = "team@termrecorder.dev"}
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["terminal", "debugging", "recording", "session", "cli"]
+
+[project.scripts]
+termrecorder = "termrecorder.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/termrecorder/termrecorder"
+Documentation = "https://github.com/termrecorder/termrecorder#readme"
+Repository = "https://github.com/termrecorder/termrecorder.git"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["termrecorder*"]
+
+[tool.black]
+line-length = 88
+target-version = ['py38', 'py39', 'py310', 'py311']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
