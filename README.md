@@ -1,5 +1,7 @@
 # TermRecorder - 终端调试会话录制与结构化存储
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 ## 项目名称
 **TermRecorder**
 
@@ -79,7 +81,7 @@ termrecorder replay --session debug-login-issue
 ## 安装方法
 
 ```bash
-pip install termrecorder
+pip install "git+https://github.com/zkzWilliamzhou/termrecorder.git"
 # 或
 git clone https://github.com/yourname/termrecorder.git
 cd termrecorder
